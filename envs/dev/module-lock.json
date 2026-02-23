@@ -1,0 +1,8 @@
+{
+  "modules": {
+    "networking": {
+      "source": "tf-mod-networking",
+      "version": "v1"
+    }
+  }
+}
