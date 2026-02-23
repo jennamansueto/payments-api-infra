@@ -1,5 +1,5 @@
 module "networking" {
-  source        = "../../../tf-mod-networking/versions/v1"
+  source        = "../../../tf-mod-networking/versions/v2"
   environment   = "dev"
   address_space = "10.10.0.0/16"
   subnet_count  = 2
@@ -7,5 +7,5 @@ module "networking" {
 
 output "subnet_ids" {
   description = "Subnet IDs from the networking module"
-  value       = module.networking.subnet_ids
+  value       = module.networking.private_subnet_ids
 }
